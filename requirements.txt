@@ -2,7 +2,7 @@
 anthropic>=0.39.0
 websocket-client>=1.6.0
 asyncio>=3.4.3
-aiohttp==3.11.11  # Updated to match linux-desktop-environment version
+aiohttp==3.13.4  # Updated to match linux-desktop-environment version
 click==8.2.1  # Updated to match linux-desktop-environment version
 python-dotenv==1.0.1  # Updated to match linux-desktop-environment version
 pydantic==2.10.7  # Updated to match linux-desktop-environment version
