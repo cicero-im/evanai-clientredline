@@ -128,7 +128,7 @@ Wand==0.6.13
 unoserver==3.3.2
 markdownify==1.2.0
 marko==2.2.0
-mistune==3.1.4
+mistune==3.2.1
 defusedxml==0.7.1
 joblib==1.5.2
 packaging==25.0
