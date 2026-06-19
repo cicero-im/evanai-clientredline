@@ -105,7 +105,7 @@ argparse==1.4.0
 fire==0.8.1
 
 # Cryptography & Security
-cryptography==46.0.0
+cryptography==48.0.1
 pycryptodome==3.22.0
 passlib==1.7.4
 bcrypt==4.2.1
